@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PORT=52931
+PORT=52981
 
 [[ $EUID -eq 0 ]] || { echo "Запустите через sudo"; exit 1; }
 
